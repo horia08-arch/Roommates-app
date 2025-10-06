@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="logInPane" prefHeight="446.0" prefWidth="343.0" stylesheets="@../css-files/LogInStyles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SceneController">
+   <children>
+      <Button layoutX="133.0" layoutY="330.0" mnemonicParsing="false" onAction="#logInButtonPressed" prefHeight="39.0" prefWidth="80.0" styleClass="buttons" text="Log in">
+         <font>
+            <Font size="12.0" />
+         </font></Button>
+      <TextField fx:id="usernameField" layoutX="79.0" layoutY="183.0" prefHeight="32.0" prefWidth="188.0" styleClass="text-field" />
+      <Text id="password" layoutX="84.0" layoutY="259.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="my-label" text="Password">
+         <font>
+            <Font size="12.0" />
+         </font>
+      </Text>
+      <Text id="username" layoutX="84.0" layoutY="178.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="my-label" text="Username">
+         <font>
+            <Font size="12.0" />
+         </font>
+      </Text>
+      <Text layoutX="32.0" layoutY="67.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="login-title" text="Welcome to Roomies" />
+      <Text layoutX="32.0" layoutY="88.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="login-subtitle" text="Log in to organize your home life with ease" />
+      <Text id="or" layoutY="396.0" strokeType="OUTSIDE" strokeWidth="0.0" text="or" textAlignment="CENTER" wrappingWidth="343.5" />
+      <Button id="register" layoutX="143.0" layoutY="406.0" onAction="#registerButtonPressed" text="Register" textAlignment="CENTER" />
+      <PasswordField fx:id="passwordField" layoutX="79.0" layoutY="263.0" prefHeight="40.0" prefWidth="188.0" />
+      <Label fx:id="logInErrorLabel" alignment="CENTER" contentDisplay="CENTER" layoutY="310.0" prefHeight="18.0" prefWidth="343.0" styleClass="login-error-label" text="Invalid username or password" visible="false" />
+   </children>
+</AnchorPane>

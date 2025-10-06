@@ -1,0 +1,6 @@
+ApartmentId,tenantId,JoinDate,FirstName,LastName,email,passwordHash
+2,2,2025-06-10,Horia,Oprescu,h@h.com,krOrXhNNbhGVgN50/AiNYw==:f7Ssjdzt3OefPtxQpsEaUNigEkOwDfFDb7Y5u1d0ypA=
+Frederiklaan 10A,5,2025-06-17,Vladimir,Andrei,vlady@gmail.com,lRuGB00XaMSklRqgj+cn5A==:NzFQNlzssPN9Waw5bP9vxeklXgnOaEVHdvG8+Mtb+rI=
+Kaisersracht 1F,6,2025-06-17,Alexia,Zamfir,alexia.crina@gmail.com,jfeEzhQW0eVL4BeMO7zTEA==:y77CqVlFx5f6N4fKtCM8ABs5rNGCmhGJqvf47mJUqNU=
+Kaisersracht 1F,6,2025-06-17,Test,Test,test@test.nl,gCmnFW7jilxM32EqcVTUAw==:C5rotZbDBmZUSBTiuaYfmP4AKModDWYn+/7lkL8/Oj4=
+Stationsplein 5611AC,7,2025-06-18,Ciocan,Nicovala,cioco@gmail.com,l6MjO3qNJnlj3UZZonEKag==:ELYn2L/q0hWyH2BoH3zrh5tLZsYCIBMbjfJaxIBxc1c=

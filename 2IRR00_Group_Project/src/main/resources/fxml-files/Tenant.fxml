@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Circle?>
+
+<HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="60.0" prefWidth="400.0" stylesheets="@../css-files/ApartmentStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <StackPane prefHeight="60.0" prefWidth="77.0">
+         <children>
+            <Circle fx:id="avatarCircle" fill="DODGERBLUE" radius="22.0" stroke="BLACK" strokeType="INSIDE" styleClass="avatar" />
+            <Label id="avatarInitials" fx:id="avatar" stylesheets="@../css-files/ApartmentStyle.css" />
+         </children>
+      </StackPane>
+      <Label fx:id="nameLabel" alignment="CENTER" prefHeight="60.0" prefWidth="163.0" styleClass="name" text="Name" />
+      <Label fx:id="joinDate" alignment="CENTER" prefHeight="20.0" prefWidth="160.0" styleClass="date" text="Join Date" />
+   </children>
+</HBox>

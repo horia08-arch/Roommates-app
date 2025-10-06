@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="320.0" prefWidth="130.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="40.0" prefWidth="130.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css">
+         <children>
+            <CheckBox fx:id="meatCheckBox" mnemonicParsing="false" />
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="17.0" prefWidth="203.0" styleClass="item" text="Meat" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="40.0" prefWidth="130.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css">
+         <children>
+            <CheckBox fx:id="fruitCheckBox" mnemonicParsing="false" />
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="17.0" prefWidth="203.0" styleClass="item" text="Fruit" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="40.0" prefWidth="130.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css">
+         <children>
+            <CheckBox fx:id="vegetableCheckBox" mnemonicParsing="false" />
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="17.0" prefWidth="203.0" styleClass="item" text="Vegetable" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="40.0" prefWidth="130.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css">
+         <children>
+            <CheckBox fx:id="condimentCheckBox" mnemonicParsing="false" />
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="17.0" prefWidth="203.0" styleClass="item" text="Condiment" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="40.0" prefWidth="130.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css">
+         <children>
+            <CheckBox fx:id="desertCheckBox" mnemonicParsing="false" />
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="17.0" prefWidth="203.0" styleClass="item" text="Desert" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="40.0" prefWidth="130.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css">
+         <children>
+            <CheckBox fx:id="toiletCheckBox" mnemonicParsing="false" />
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="17.0" prefWidth="203.0" styleClass="item" text="Toilet" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="40.0" prefWidth="130.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css">
+         <children>
+            <CheckBox fx:id="kitchenCheckBox" mnemonicParsing="false" />
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="17.0" prefWidth="203.0" styleClass="item" text="Kitchen" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="40.0" prefWidth="130.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css">
+         <children>
+            <CheckBox fx:id="othersCheckBox" mnemonicParsing="false" />
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="17.0" prefWidth="203.0" styleClass="item" text="Others" />
+         </children>
+      </HBox>
+   </children>
+</VBox>

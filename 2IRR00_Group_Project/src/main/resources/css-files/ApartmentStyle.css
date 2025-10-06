@@ -1,0 +1,49 @@
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+.scroll-bar:vertical {
+    -fx-opacity: 0.1;
+}
+
+.scroll-pane .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-max-height: 0;
+}
+
+.stage {
+    -fx-background-color: white;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+}
+
+#avatarInitials {
+    -fx-text-fill: white;
+    -fx-font-family: "Arial Rounded MT Bold";
+    -fx-font-size: 12px;
+}
+
+.avatar {
+    -fx-stroke: #cacaca;
+    -fx-fill: linear-gradient(from 80% 0% to 0% 100%,
+    #ff4747 0%,
+    #00ffd9 100%);
+    -fx-stroke-width: 4px;
+}
+
+.name {
+    -fx-text-fill: #616161;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.date {
+    -fx-text-fill: #616161;
+    -fx-font-size: 14px;
+}

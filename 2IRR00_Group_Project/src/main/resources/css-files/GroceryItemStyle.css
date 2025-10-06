@@ -1,0 +1,109 @@
+.container {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+}
+
+.card {
+    -fx-background-color: transparent;
+}
+
+.check-box {
+    -fx-padding: 0.3em;
+    -fx-background-color: transparent;
+    -fx-text-fill: #333;
+    -fx-font-size: 14px;
+}
+
+.add-grocery-item {
+    -fx-background-color: transparent;
+    -fx-padding: 8;
+}
+
+.text-field {
+    -fx-background-color: #c6c6c6;            /* medium gray background */
+    -fx-text-fill: white;                  /* text color */
+    -fx-prompt-text-fill: white;           /* prompt (placeholder) text */
+    -fx-background-radius: 6;              /* rounded corners */
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+    -fx-padding: 6 10;
+    -fx-focus-color: #777777;              /* subtle focus ring */
+    -fx-faint-focus-color: transparent;    /* no faint blue glow */
+}
+
+.text-field:hover {
+    -fx-background-color: #555;
+}
+
+.text-field:focused {
+    -fx-background-color: #333;
+}
+
+.check-box .box {
+    -fx-shape: "M 0 8 A 8 8 0 1 1 16 8 A 8 8 0 1 1 0 8"; /* circle shape */
+    -fx-background-color: white;
+    -fx-border-color: #777;
+    -fx-border-width: 2px;
+    -fx-min-width: 16px;
+    -fx-min-height: 16px;
+    -fx-max-width: 16px;
+    -fx-max-height: 16px;
+    -fx-alignment: center;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #5cb85c;
+    -fx-border-color: #4cae4c;
+}
+
+.check-box:selected .mark {
+    -fx-shape: "M0,5 L2,8 L8,0";
+    -fx-scale-x: 1.2;
+    -fx-scale-y: 1.2;
+    -fx-stroke: white;
+    -fx-stroke-width: 2;
+    -fx-background-insets: 0;
+}
+
+.item {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: #636363;
+}
+
+.add-button {
+    -fx-background-color: #d6d5d5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10px;
+    -fx-transition: 0.3s ease-in-out;
+}
+
+.add-button:hover {
+    -fx-background-color: linear-gradient(to right, #41c741, #34ac34);
+}
+
+.add-button:pressed {
+    -fx-background-color: #2e992e;
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+.scroll-bar:vertical {
+    -fx-opacity: 0.1;
+}
+
+.scroll-pane .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-max-height: 0;
+}

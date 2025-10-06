@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="400.0" styleClass="container" stylesheets="@../css-files/ChoreStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" prefHeight="555.0" prefWidth="400.0" style="-fx-background-radius: 20; -fx-border-radius: 20;" styleClass="scroll-bar" stylesheets="@../css-files/ChoreStyle.css">
+         <content>
+            <VBox fx:id="choreSpace" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="400.0" styleClass="stage" stylesheets="@../css-files/ChoreStyle.css" />
+         </content>
+      </ScrollPane>
+      <Button fx:id="addChoreButton" alignment="CENTER" mnemonicParsing="false" prefHeight="44.0" prefWidth="400.0" styleClass="add-button" stylesheets="@../css-files/ChoreStyle.css" text="Add Chore" />
+   </children>
+</VBox>

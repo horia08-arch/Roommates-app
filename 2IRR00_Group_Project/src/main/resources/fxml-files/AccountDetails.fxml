@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+
+<AnchorPane fx:id="accountPane" prefWidth="400" styleClass="account-container" stylesheets="@../css-files/AccountStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+
+   <children>
+      <HBox alignment="CENTER_LEFT" spacing="20" AnchorPane.bottomAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="20">
+         <children>
+
+            <!-- Avatar -->
+            <StackPane fx:id="avatarStack" prefHeight="48" prefWidth="48">
+               <Circle fx:id="avatarCircle" radius="41.0" />
+               <Label fx:id="avatarInitials" styleClass="avatar-initials" />
+            </StackPane>
+
+            <!-- Info section -->
+            <VBox spacing="6">
+               <Label fx:id="nameLabel" styleClass="account-name" />
+               <Label fx:id="emailLabel" styleClass="account-email" />
+               <Label fx:id="apartmentLabel" styleClass="account-meta" />
+               <Label fx:id="idLabel" styleClass="account-meta" />
+            </VBox>
+
+            <!-- Join date on the right -->
+            <Pane HBox.hgrow="ALWAYS" />
+            <Label fx:id="joinDateLabel" styleClass="join-date" />
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

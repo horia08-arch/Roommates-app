@@ -1,0 +1,172 @@
+.combo-box, .spinner {
+    -fx-background-color: #c6c6c6;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+    -fx-padding: 4 8;
+    -fx-prompt-text-fill: white;
+    -fx-focus-color: white;
+    -fx-faint-focus-color: transparent;
+}
+
+.stage {
+    -fx-background-color: white;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-pref-height: -1;
+}
+
+.combo-box .list-cell,
+.spinner .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+}
+
+/* Dropdown arrow */
+.combo-box .arrow-button,
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+    -fx-background-color: #dfdede;
+    -fx-background-radius: 0 6 6 0;
+}
+
+/* Dropdown popup list */
+.combo-box-popup .list-view {
+    -fx-background-color:#c6c6c6;
+    -fx-control-inner-background: #c6c6c6;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-font-size: 12px;
+}
+
+.choice-box {
+    -fx-background-color: #c6c6c6;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+    -fx-focus-color: #777;
+    -fx-faint-focus-color: transparent;
+}
+
+/* Displayed selected item */
+.choice-box > .label {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+}
+
+/* Dropdown arrow area */
+.choice-box .open-button {
+    -fx-background-color: #dfdfdf;
+    -fx-background-radius: 0 6 6 0;
+}
+
+/* Popup menu */
+.choice-box .context-menu {
+    -fx-background-color: #c6c6c6;
+    -fx-background-radius: 6;
+}
+
+.choice-box .menu-item > .label {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+}
+
+.text-field {
+    -fx-background-color: #c6c6c6;            /* medium gray background */
+    -fx-text-fill: white;                  /* text color */
+    -fx-prompt-text-fill: white;           /* prompt (placeholder) text */
+    -fx-background-radius: 6;              /* rounded corners */
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+    -fx-padding: 6 10;
+    -fx-focus-color: #777777;              /* subtle focus ring */
+    -fx-faint-focus-color: transparent;    /* no faint blue glow */
+}
+
+
+.check-box .box {
+    -fx-shape: "M 0 8 A 8 8 0 1 1 16 8 A 8 8 0 1 1 0 8"; /* circle shape */
+    -fx-background-color: white;
+    -fx-border-color: #777;
+    -fx-border-width: 2px;
+    -fx-min-width: 16px;
+    -fx-min-height: 16px;
+    -fx-max-width: 16px;
+    -fx-max-height: 16px;
+    -fx-alignment: center;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #5cb85c;
+    -fx-border-color: #4cae4c;
+}
+
+.check-box:selected .mark {
+    -fx-shape: "M0,5 L2,8 L8,0";
+    -fx-scale-x: 1.2;
+    -fx-scale-y: 1.2;
+    -fx-stroke: white;
+    -fx-stroke-width: 2;
+    -fx-background-insets: 0;
+}
+
+.text-area {
+    -fx-background-color: #c6c6c6;            /* Matte gray background */
+    -fx-text-fill: white;                  /* Input text color */
+    -fx-prompt-text-fill: white;           /* Placeholder/prompt text */
+    -fx-background-radius: 6;              /* Rounded corners */
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+    -fx-padding: 6 10;
+    -fx-focus-color: #777;
+    -fx-faint-focus-color: transparent;
+}
+
+.text-area .content {
+    -fx-background-color: #c6c6c6;     /* Remove inner white box */
+}
+
+
+.add-chore-card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #dddddd;
+    -fx-border-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 4, 0, 0, 1);
+}
+
+.form-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+.add-button {
+    -fx-background-color: #d6d5d5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-transition: 0.3s ease-in-out;
+}
+
+.add-button:hover {
+    -fx-background-color: linear-gradient(to right, #41c741, #34ac34);
+}
+
+.add-button:pressed {
+    -fx-background-color: #2e992e;
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+.prompt {
+    -fx-font-size: 12px;
+    -fx-font-family: sans-serif;
+}
+

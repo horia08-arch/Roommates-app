@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="logInPane" prefHeight="990.0" prefWidth="600.0" stylesheets="@../css-files/LogInStyles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView fitHeight="226.0" fitWidth="230.0" layoutX="193.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Images/roomies-logo.png" />
+         </image>
+      </ImageView>
+      <TextField fx:id="usernameField" layoutX="165.0" layoutY="453.0" prefHeight="60.0" prefWidth="270.0" styleClass="text-field" stylesheets="@../css-files/LogInStyles.css" />
+      <Text layoutX="128.0" layoutY="315.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="login-subtitle" text="Log In to organize your home life with ease" wrappingWidth="347.0" />
+      <Text layoutX="139.0" layoutY="288.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="login-title" text="Welcome to Roomies" wrappingWidth="321.13671875" />
+      <Text id="username" layoutX="165.0" layoutY="447.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="my-label" text="Email" wrappingWidth="273.0" />
+      <Text id="password" layoutX="165.0" layoutY="607.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="my-label" text="Password" wrappingWidth="273.0" />
+      <Button id="register" layoutX="255.0" layoutY="866.0" mnemonicParsing="false" onAction="#registerButtonPressed" prefHeight="41.0" prefWidth="90.0" stylesheets="@../css-files/LogInStyles.css" text="Register" />
+      <Button layoutX="215.0" layoutY="764.0" mnemonicParsing="false" onAction="#logInButtonPressed" prefHeight="61.0" prefWidth="170.0" styleClass="buttons" stylesheets="@../css-files/LogInStyles.css" text="Log in" />
+      <Text id="or" layoutX="291.0" layoutY="860.0" strokeType="OUTSIDE" strokeWidth="0.0" text="or" wrappingWidth="15.13671875" />
+      <Label fx:id="logInErrorLabel" layoutX="189.0" layoutY="687.0" prefHeight="23.0" prefWidth="220.0" styleClass="login-error-label" text="Invalid Username or Password" visible="false" />
+      <PasswordField fx:id="passwordField" layoutX="165.0" layoutY="612.0" prefHeight="60.0" prefWidth="273.0" styleClass="text-field" />
+   </children>
+</AnchorPane>

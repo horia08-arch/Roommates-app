@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane id="addApartmentPane" prefHeight="171.0" prefWidth="358.0" stylesheets="@../css-files/AddApartmentStyle.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SceneController">
+   <children>
+      <Button layoutX="135.0" layoutY="113.0" mnemonicParsing="false" prefHeight="29.0" prefWidth="89.0" styleClass="buttons" text="Add" onAction="#addApartment" />
+      <TextField fx:id="apartmentField" layoutX="103.0" layoutY="58.0" prefHeight="12.0" prefWidth="154.0" styleClass="text-field" />
+      <Text layoutX="69.0" layoutY="31.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="apartment-title" text="Enter apartment number" textAlignment="CENTER" wrappingWidth="221.0" />
+   </children>
+</AnchorPane>

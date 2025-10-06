@@ -1,0 +1,2 @@
+apartmentId,name,difficulty,description,assignedTenant,daysToReset,deadline,recurrent,finished
+1,WashDishes,2,Clean all dishes,20,7,2025-06-18,true,false

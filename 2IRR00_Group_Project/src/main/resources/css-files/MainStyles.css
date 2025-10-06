@@ -1,0 +1,141 @@
+.root {
+    -fx-background-color: #acacac;
+}
+
+.header {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%,
+        #0079f4 0%,
+        #00bfff 80%,
+        rgb(71, 255, 237) 100%,  /* subtle white highlight */
+        #00bfff 100%);
+    -fx-padding: 10px;
+}
+
+
+.content-ribbon {
+    -fx-background-color: white;
+}
+
+.ribbon-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-focus-faint-color: transparent;
+    -fx-effect: null;
+}
+
+.ribbon-button :pressed {
+    -fx-background-color: #d6d6d6;
+}
+
+.ribbon-button :disabled {
+    -fx-background-color: #d6d6d6;
+}
+
+#avatarInitials {
+    -fx-text-fill: white;
+    -fx-font-family: "Arial Rounded MT Bold";
+    -fx-font-size: 30px;
+}
+
+.menu {
+    -fx-background-color: white;
+
+}
+
+.avatar {
+    -fx-stroke: #cacaca;
+    -fx-fill: linear-gradient(from 80% 0% to 0% 100%,
+    #ff4747 0%,
+    #00ffd9 100%);
+    -fx-stroke-width: 4px;
+}
+
+.apartment-space {
+    -fx-background-color: #dddddd;
+}
+
+.label {
+    -fx-font-family: sans-serif;
+    -fx-font-size: 28px;
+    -fx-alignment: center;
+    -fx-text-fill: #616161;
+}
+
+.app-title{
+    -fx-fill: white;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-effect: dropshadow(one-pass-box, rgba(0,0,0,0.2), 2, 0, 0, 1);
+}
+
+.add-button {
+    -fx-background-color: linear-gradient(to right, #00c6ff, #0072ff);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-cursor: hand;
+    -fx-padding: 8px 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 5, 0, 0, 2);
+}
+
+.add-button:hover {
+    -fx-background-color: linear-gradient(to right, #0072ff, #00c6ff);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 8, 0, 0, 3);
+}
+
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #333;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-padding: 10px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 2);
+    -fx-border-color: transparent;
+    -fx-focus-color: #00c6ff;
+    -fx-faint-focus-color: transparent;
+}
+
+.list-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-padding: 10px;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 2);
+}
+
+.list-cell {
+    -fx-font-size: 14px;
+    -fx-padding: 8px;
+    -fx-text-fill: #333333;
+    -fx-background-color: transparent;
+}
+
+.list-cell:filled:selected, .list-cell:filled:selected:hover {
+    -fx-background-color: linear-gradient(to right, #00c6ff, #0072ff);
+    -fx-text-fill: white;
+}
+
+.logout-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-border-width: 1px;
+    -fx-border-color: #ffffff;
+    -fx-cursor: hand;
+    -fx-border-radius: 10px;
+}
+
+.logout-button:hover {
+    -fx-text-fill: #ffffff;
+    -fx-underline: true;
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+}

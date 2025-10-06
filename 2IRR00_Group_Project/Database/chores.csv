@@ -1,0 +1,9 @@
+apartmentId,name,difficulty,description,assignedTenant,daysToReset,deadline,recurrent,finished
+Kaisersracht 1F,Take Out Trash,1,Bring bins to the curb,3,7,2025-06-25,true,false
+Kaisersracht 1F,Wipe Kitchen Counter,1,Disinfect and wipe surfaces,4,3,2025-06-20,true,false
+Kaisersracht 1F,Vacuum Living Room,2,Full vacuum under furniture,3,5,2025-06-23,true,false
+Kaisersracht 1F,Clean Bathroom Mirror,2,Polish mirror with glass spray,4,10,2025-06-28,false,false
+Kaisersracht 1F,Mop Kitchen Floor,3,Use soap and mop entire floor,3,7,2025-06-25,true,false
+Kaisersracht 1F,Deep Clean Oven,4,Scrub inside and clean grills,4,21,2025-07-05,false,false
+Kaisersracht 1F,Wash All Windows,5,Clean interior and exterior windows,3,30,2025-07-10,false,false
+Kaisersracht 1F,Make An App,5,Make a chore making app.,3,1,2025-06-19,false,false

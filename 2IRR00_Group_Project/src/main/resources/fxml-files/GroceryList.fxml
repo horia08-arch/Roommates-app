@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="250.0" styleClass="container" stylesheets="@../css-files/GroceryItemStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" prefHeight="555.0" prefWidth="250.0" style="-fx-background-radius: 20; -fx-border-radius: 20;" styleClass="scroll-bar" stylesheets="@../css-files/GroceryItemStyle.css">
+            <content>
+                <VBox fx:id="grocerySpace" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="0.0" prefWidth="250.0" styleClass="stage" />
+            </content>
+        </ScrollPane>
+      <Button fx:id="addItemButton" alignment="CENTER" mnemonicParsing="false" prefHeight="43.0" prefWidth="250.0" styleClass="add-button" stylesheets="@../css-files/ChoreStyle.css" text="Add Item" />
+    </children>
+</VBox>

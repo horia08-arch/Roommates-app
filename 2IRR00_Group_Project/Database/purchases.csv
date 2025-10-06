@@ -1,0 +1,4 @@
+tenantId,value,description,paid,purchaseDate
+3,15.5,Laundry Detergent,false,2023-08-01
+3,120.0,Groceries,true,2023-05-10
+4,40.0,Internet Bill,true,2023-07-12
